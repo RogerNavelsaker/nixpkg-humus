@@ -2,13 +2,13 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "humus";
-  version = "0.1.0-712025ea";
+  version = "0.1.0-4f3a1d96";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "humus";
-    rev = "712025ea17be12a41f00b23121201cec7a931d41";
-    hash = "sha256-9grIt5yoE/QoxqOlLvzEbtugLuxMo6WwpX1TmhfKwF0=";
+    rev = "4f3a1d962c66a178a16032b7fa04b2f630273b7a";
+    hash = "sha256-fxuXxt/alhYXg8p8fhG5HcPOe7pSxgRIdCqwJsDO1lI=";
   };
 
   cargoLock = {
