@@ -2,19 +2,19 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "humus";
-  version = "0.1.0-4f3a1d96";
+  version = "0.1.0-2894f8cf";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "humus";
-    rev = "4f3a1d962c66a178a16032b7fa04b2f630273b7a";
-    hash = "sha256-fxuXxt/alhYXg8p8fhG5HcPOe7pSxgRIdCqwJsDO1lI=";
+    rev = "2894f8cf272045cecd1bcca0acad8740b49f5c61";
+    hash = "sha256-gueOywoqTgHXKiuvKxSVrjez9yN8ljY5Fx/BCl6oC+4=";
   };
 
   cargoLock = {
     lockFile = ../Cargo.lock;
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-iX8CoDtyl94+D9LRquoqvUvVm8HzI/0nXltDaSJVNyo=";
+      "rhizome-0.1.0" = "sha256-Cv6e01hy2xXwmja+JpKKeTEuHseG6DnguTrIMGAKiyI=";
     };
   };
 
