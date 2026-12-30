@@ -14,7 +14,7 @@ rustPlatform.buildRustPackage rec {
   cargoLock = {
     lockFile = ../Cargo.lock;
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-Cv6e01hy2xXwmja+JpKKeTEuHseG6DnguTrIMGAKiyI=";
+      "rhizome-0.1.0" = "sha256-5icFljgKZWZoI+xQ5/7NZrf1oAkX2uunb98f0GsXTDU=";
     };
   };
 
